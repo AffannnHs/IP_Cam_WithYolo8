@@ -2,7 +2,7 @@
 
 Aplikasi Python untuk menampilkan CCTV (HLS `.m3u8`) secara fullscreen, menjalankan deteksi objek real-time menggunakan Ultralytics YOLOv8, lalu menggambar bounding box di video.
 
-![Demo](screenshots/Titik_Nol_KM_20260216_153616.jpg)
+![Demo](192058.png)
 
 ## Fitur
 
